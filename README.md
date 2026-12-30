@@ -1,36 +1,29 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>🔭 I'm currently working on Python Full Stack Development projects.<br><br>👯 I'm looking to collaborate on Python, Web Development, and AI-based projects.<br><br>🤝 I'm looking for help with improving my coding skills and building real-world applications.<br><br>🌱 I'm currently learning Python, Django, HTML, CSS, JavaScript, SQL, and AI Integration.<br><br>💬 Ask me about Python, Web Development, SQL, and Electronics & Communication Engineering.<br><br>⚡ Fun fact: I'm an ECE graduate passionate about technology, innovation, and software development
+<p>
+  <a href="https://github.com/andevenky8-hue">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=andevenky8-hue&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228571649%3Fu%3D4ac3268bb9ebdaa6f85df585178538a8b4462bd3%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=andevenky8-hue&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F228571649%3Fu%3D4ac3268bb9ebdaa6f85df585178538a8b4462bd3%26v%3D4&amp;mode=light" alt="andevenky8-hue — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
+<p>
+  <a href="https://github.com/andevenky8-hue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@andevenky8-hue" height="32"></picture></a>
+  <a href="https://github.com/andevenky8-hue/Waste-segregation-process"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Waste-segregation-process&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Waste-segregation-process&amp;mode=light" alt="Waste-segregation-process" height="32"></picture></a>
+  <a href="https://github.com/andevenky8-hue?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=andevenky8-hue&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/CBeb6htap) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/v4nkatesh_royal_07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ande-venkatesh-3946512b0) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ande venkatesh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:andevenky8@gmail.com) 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=andevenky8-hue&amp;skin=blueprint-cad&amp;n=1&amp;c=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=andevenky8-hue&amp;skin=blueprint-cad&amp;n=1&amp;c=1&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=andevenky8-hue&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=andevenky8-hue&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=andevenky8-hue&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+  <a href="https://github.com/andevenky8-hue/Waste-segregation-process"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=andevenky8-hue&amp;skin=blueprint-cad&amp;i=0&amp;r=Waste-segregation-process&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=andevenky8-hue&amp;skin=blueprint-cad&amp;i=0&amp;r=Waste-segregation-process&amp;mode=light" alt="Waste-segregation-process" width="49%"></picture></a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=andevenky8-hue&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=andevenky8-hue&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=andevenky8-hue&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=andevenky8-hue&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>
+  <a href="https://github.com/andevenky8-hue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=andevenky8-hue&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=andevenky8-hue&amp;skin=blueprint-cad&amp;mode=light" alt="andevenky8-hue's contribution space shooter" width="100%"></picture></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!--
-**andevenky8-hue/andevenky8-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=andevenky8-hue">GitSkins</a></sub>
